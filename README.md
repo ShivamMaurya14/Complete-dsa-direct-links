@@ -69,8 +69,8 @@ By giving the AI the first move, we allow it to dictate the pace and aggressivel
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd <repository-directory>
+   git clone https://github.com/ShivamMaurya14/Unbeatable-Tic-Tac-Toe-RL.git
+   cd Unbeatable-Tic-Tac-Toe-RL
    ```
 
 2. **Install dependencies**:
